@@ -1,8 +1,8 @@
 ﻿{
-    "version":  "3.3.9",
-    "versionCode":  30309,
-    "releaseDate":  "2026-12-09",
-    "changelog":  "LineEcho v3.3.9 - Atualizacao automatica OTA [Root e Lite]",
+    "version":  "3.4.0",
+    "versionCode":  30400,
+    "releaseDate":  "2026-12-11",
+    "changelog":  "LineEcho v3.4.0 - Atualizacao automatica OTA [Root e Lite]",
     "root_apk_url":  "https://github.com/MarlonMVieira/LineEcho/releases/latest/download/LineEcho.apk",
     "lite_apk_url":  "https://github.com/MarlonMVieira/LineEcho/releases/latest/download/LineEcho_Lite.apk"
 }
